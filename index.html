@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscar Personaje de Star Wars</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; }
+        form { background: #f4f4f4; padding: 20px; border-radius: 8px; }
+        input[type="text"] { padding: 8px; width: 200px; }
+        button { padding: 8px 12px; }
+        #infoPersonaje { margin-top: 20px; }
+        #infoPersonaje p { margin: 5px 0; }
+        #errorMensaje { color: red; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>App de Star Wars (SWAPI)</h1>
+    <form>
+        <label for="nombre">Nombre del Personaje:</label>
+        <input type="text" name="nombre" id="nombre" placeholder="Ej: Luke">
+        <button id="botonBuscar">Buscar</button>
+
+        <h3>Información del Personaje</h3>
+        <div id="infoPersonaje">
+            <p><b>Nombre:</b> <span id="infoNombre"></span></p>
+            <p><b>Masa (Peso):</b> <span id="infoMasa"></span></p>
+            <p><b>Altura:</b> <span id="infoAltura"></span></p>
+            <p><b>Color de Ojos:</b> <span id="infoOjos"></span></p>
+        </div>
+        <p id="errorMensaje"></p>
+    </form>
+
+    <script src="jd.js"></script> 
+</body>
+</html>
